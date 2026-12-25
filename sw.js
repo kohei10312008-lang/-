@@ -1,5 +1,5 @@
 /* マネープランナー Pro｜資産運用シミュレーション Service Worker */
-const CACHE = '--pwa-v1';
+const CACHE = '--pwa-v2';
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
